@@ -1,0 +1,38 @@
+# Frontend (React)
+eagritrade-frontend/node_modules/
+eagritrade-frontend/build/
+eagritrade-frontend/.env
+eagritrade-frontend/.env.local
+eagritrade-frontend/package-lock.json
+
+# .NET Backend
+EAgriTradeAPI/bin/
+EAgriTradeAPI/obj/
+EAgriTradeAPI/EAgriTrade.db
+EAgriTradeAPI/EAgriTrade.db-shm
+EAgriTradeAPI/EAgriTrade.db-wal
+EAgriTradeAPI/.vs/
+EAgriTradeAPI/*.user
+
+# Java Spring Boot Backend
+eagritrade-springboot/target/
+eagritrade-springboot/.mvn/
+eagritrade-springboot/mvnw
+eagritrade-springboot/mvnw.cmd
+eagritrade-springboot/HELP.md
+eagritrade-springboot/*.log
+eagritrade-springboot/springboot.log
+eagritrade-springboot/.idea/
+eagritrade-springboot/*.iml
+
+# OS specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

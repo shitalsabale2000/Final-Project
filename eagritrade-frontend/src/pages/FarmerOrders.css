@@ -1,0 +1,288 @@
+.farmer-orders-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.orders-header {
+  margin-bottom: 30px;
+}
+
+.orders-header h2 {
+  color: #2c3e50;
+  font-size: 32px;
+  margin: 0 0 10px 0;
+}
+
+.orders-info {
+  color: #7f8c8d;
+  font-size: 16px;
+  margin: 0;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.empty-state h3 {
+  color: #2c3e50;
+  margin: 0 0 10px 0;
+}
+
+.empty-state p {
+  font-size: 18px;
+  color: #7f8c8d;
+  margin: 10px 0;
+}
+
+.help-text {
+  font-size: 16px !important;
+  color: #3498db !important;
+  margin-top: 20px !important;
+  margin-bottom: 10px !important;
+}
+
+.help-list {
+  text-align: left;
+  display: inline-block;
+  margin: 10px 0;
+  padding-left: 20px;
+  color: #7f8c8d;
+  font-size: 16px;
+}
+
+.help-list li {
+  margin: 8px 0;
+}
+
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.order-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+  transition: transform 0.3s;
+}
+
+.order-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #ecf0f1;
+}
+
+.order-header h3 {
+  color: #2c3e50;
+  margin: 0 0 5px 0;
+  font-size: 20px;
+}
+
+.order-date {
+  color: #7f8c8d;
+  font-size: 14px;
+  margin: 0;
+}
+
+.order-badges {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-end;
+}
+
+.status-badge,
+.payment-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status-pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.status-confirmed {
+  background: #d1ecf1;
+  color: #0c5460;
+}
+
+.status-shipped {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status-delivered {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status-cancelled {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.payment-pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.payment-completed {
+  background: #d4edda;
+  color: #155724;
+}
+
+.payment-failed {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.order-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.order-product,
+.order-buyer,
+.order-quantity,
+.order-amount,
+.order-address {
+  color: #34495e;
+  font-size: 14px;
+}
+
+.order-product strong,
+.order-buyer strong,
+.order-quantity strong,
+.order-amount strong,
+.order-address strong {
+  color: #2c3e50;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.order-amount {
+  color: #27ae60;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.order-address {
+  grid-column: 1 / -1;
+}
+
+.order-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn-confirm,
+.btn-ship,
+.btn-deliver,
+.btn-cancel {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 14px;
+}
+
+.btn-confirm {
+  background: #3498db;
+  color: white;
+}
+
+.btn-confirm:hover {
+  background: #2980b9;
+}
+
+.btn-ship {
+  background: #f39c12;
+  color: white;
+}
+
+.btn-ship:hover {
+  background: #e67e22;
+}
+
+.btn-deliver {
+  background: #27ae60;
+  color: white;
+}
+
+.btn-deliver:hover {
+  background: #229954;
+}
+
+.btn-cancel {
+  background: #e74c3c;
+  color: white;
+}
+
+.btn-cancel:hover {
+  background: #c0392b;
+}
+
+.loading {
+  text-align: center;
+  padding: 60px 20px;
+  font-size: 18px;
+  color: #7f8c8d;
+}
+
+.error-message {
+  background: #fee;
+  color: #c33;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border-left: 4px solid #c33;
+}
+
+@media (max-width: 768px) {
+  .order-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .order-badges {
+    align-items: flex-start;
+  }
+
+  .order-details {
+    grid-template-columns: 1fr;
+  }
+
+  .order-actions {
+    flex-direction: column;
+  }
+
+  .btn-confirm,
+  .btn-ship,
+  .btn-deliver,
+  .btn-cancel {
+    width: 100%;
+  }
+}

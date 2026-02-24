@@ -1,0 +1,6 @@
+@EAgriTradeAPI_HostAddress = http://localhost:5125
+
+GET {{EAgriTradeAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
